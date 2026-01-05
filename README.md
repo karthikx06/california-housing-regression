@@ -1,7 +1,7 @@
 # California Housing Price Prediction
 
 This project explores supervised learning techniques for predicting median house values using the **California Housing dataset**.  
-The goal is to compare a simple, interpretable baseline model with a more flexible, instance-based model using concepts introduced in **Data 8**.
+The goal is to compare a simple, interpretable baseline model with a more flexible, instance-based model using concepts.
 
 ---
 
