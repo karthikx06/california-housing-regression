@@ -80,7 +80,7 @@ Predicted vs. actual values were also visualized to better understand model beha
 This project demonstrates the trade-off between **interpretability** and **model flexibility**.  
 While Linear Regression provides a simple and transparent baseline, kNN Regression better captures complex, nonlinear patterns in the data.
 
-The project establishes a strong foundation in supervised learning and model evaluation using concepts from Data 8.
+The project establishes a strong foundation in supervised learning and model evaluation.
 
 ---
 
