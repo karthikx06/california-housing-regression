@@ -104,4 +104,4 @@ Possible extensions include:
 ## 👤 Author
 
 **Dhana Karthikeya Ventrapragada**  
-UC Berkeley — Applied Mathematics  
+UC Berkeley, Applied Mathematics  
